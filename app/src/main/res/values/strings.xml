@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ListeCouleurs</string>
+    <string-array name="colors">
+        <item>Black</item>
+        <item>Blue</item>
+        <item>White</item>
+        <item>Red</item>
+        <item>Green</item>
+    </string-array>
+    <string-array name="products">
+        <item>Tapis de course</item>
+        <item>Vélo elliptique</item>
+        <item>Machine de musculation</item>
+        <item>Rameur</item>
+        <item>Vélo stationnaire</item>
+    </string-array>
+</resources>
